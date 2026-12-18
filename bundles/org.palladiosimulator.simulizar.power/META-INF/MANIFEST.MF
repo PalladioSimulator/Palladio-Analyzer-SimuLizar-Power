@@ -17,7 +17,7 @@ Require-Bundle: de.uka.ipd.sdq.simucomframework,
  org.palladiosimulator.analyzer.workflow.core;bundle-version="5.2.1",
  de.uka.ipd.sdq.simulation.abstractsimengine,
  org.palladiosimulator.recorderframework.core;bundle-version="5.2.1"
-Bundle-RequiredExecutionEnvironment: JavaSE-11
+Bundle-RequiredExecutionEnvironment: JavaSE-21
 Bundle-ActivationPolicy: lazy
 Bundle-Vendor: palladiosimulator.org
 Export-Package: org.palladiosimulator.simulizar.power,
